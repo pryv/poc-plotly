@@ -1,22 +1,18 @@
 body {
     text-align: center;
-    min-width: 500px;
     font-family: sans-serif;
 }
 
 .container {
-    width: 400px;
+    width: 100%;
+    max-width: 600px;
+    box-sizing: border-box;
     padding: 10px;
     border-radius: 6px;
     margin-bottom: 15px;
     display: inline-block;
+    text-align: left;
     background-color: #cdcdcd;
-}
-
-.container a {
-    float: left;
-    display: inline-block;
-    text-decoration: none;
 }
 
 .container a > img {
@@ -30,27 +26,9 @@ body {
     transition: opacity 500ms;
 }
 
-.container span {
-    float: right;
-    opacity: 0.75;
-    transition: opacity 500ms;
-}
-
-.container span:hover {
-    opacity: 1;
-    transition: opacity 500ms;
-}
-
 .topBar {
     height: 30px;
     margin-bottom: 5px;
-}
-
-.subContainer {
-    height: 50px;
-    padding: 5px;
-    border-radius: 6px;
-    background-color: #e6e6e6;
 }
 
 .titleContainer {
@@ -59,24 +37,8 @@ body {
 }
 
 .titleContainer h3 {
-    float: left;
     margin: 0px;
     font-size: 25px;
-}
-
-.sharinglink {
-  border: 1px solid #000000;
-  padding: 5px;
-  margin-top: 10px;
-  float: left;
-  margin: 0px;
-  font-size: 10px;
-}
-
-.buttonContainer {
-    height: 28px;
-    padding-top: 1px;
-    vertical-align: middle;
 }
 
 .pryvLogo {
@@ -84,11 +46,7 @@ body {
     height: 30px;
     margin-right: 10px;
     display: inline-block;
-}
-
-.pryvLogo > a {
-    width: 30px;
-    height: 30px;
+    vertical-align: top;
 }
 
 .title {
@@ -96,26 +54,39 @@ body {
     display: inline-block;
 }
 
-.choice {
-    float: left;
-    padding: 10px;
-    margin-top: 4px;
+.buttonContainer {
+    float: right;
+    min-height: 28px;
 }
 
 #logo-pryv {
     display: none;
 }
 
-.graphTitle h4 {
-    float: left;
-    margin: 0px;
-    height: 43px;
-    font-size: 25px;
-    padding-top: 3px;
-    line-height: 48px;
+.subContainer {
+    clear: both;
+    padding: 5px 10px;
+    border-radius: 6px;
+    background-color: #e6e6e6;
 }
 
-.graphTitle img {
-    float: left;
-    margin-right: 5px;
+.status {
+    font-size: 12px;
+    color: #a00;
+}
+
+.sharingcontainer {
+    margin-top: 10px;
+    font-size: 11px;
+}
+
+.sharinglink {
+    border: 1px solid #000000;
+    padding: 5px;
+    margin-top: 5px;
+    word-break: break-all;
+}
+
+.plot {
+    width: 100%;
 }
